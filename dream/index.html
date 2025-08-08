@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>茶小鲸 · 开业海报</title>
+
+    <!-- 把原本的 style.css 全部塞进来 -->
+    <style>
+      /* 通用装修：先清场，后统一字体 */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "PingFang SC", "Helvetica Neue", sans-serif;
+        background: linear-gradient(to bottom, #fff0f5, #ffe4e6);
+        color: #4a4a4a;
+      }
+
+      /* 局部装修1：门头居中、粉色大字 */
+      header {
+        text-align: center;
+        padding: 40px 20px;
+        background: #fff;
+      }
+      header h1 {
+        font-size: 2.5rem;
+        color: #ff4777;
+        margin-bottom: 10px;
+      }
+
+      /* 局部装修2：三杯奶茶并排 + 卡片阴影 */
+      .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 30px 20px;
+      }
+      .menu article {
+        width: 220px;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+        transition: transform 0.3s ease;
+      }
+      .menu article:hover {
+        transform: translateY(-5px); /* 悬停小上浮 */
+      }
+      .menu img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+      }
+      .menu h2 {
+        font-size: 1.1rem;
+        margin: 10px;
+      }
+      .menu span {
+        display: block;
+        text-align: center;
+        font-size: 1.2rem;
+        color: #ff4777;
+        margin-bottom: 15px;
+      }
+
+      /* 局部装修3：底部二维码居中 */
+      footer {
+        text-align: center;
+        padding: 30px 20px;
+      }
+      footer img {
+        width: 120px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- 以下内容跟原来一模一样 -->
+    <header>
+      <h1>🐋 茶小鲸 · 今日开业！</h1>
+      <p>第一杯半价，第二杯免费加料！</p>
+    </header>
+
+    <main>
+      <section class="menu">
+        <article>
+          <h2>黑糖珍珠鲜奶茶</h2>
+          <img src="C:\Users\Administrator\dream\milk1\1\生成卡通奶茶图像.png" alt="黑糖珍珠" />
+          <span>¥12</span>
+        </article>
+
+        <article>
+          <h2>满杯红柚绿</h2>
+          <img src="C:\Users\Administrator\dream\milk2\2\生成卡通奶茶图像 (1).png" alt="红柚绿" />
+          <span>¥14</span>
+        </article>
+
+        <article>
+          <h2>芋泥啵啵牛乳</h2>
+          <img src="C:\Users\Administrator\dream\milk3\3\生成卡通奶茶图像 (2).png" alt="芋泥牛乳" />
+          <span>¥15</span>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>扫码领券 👇</p>
+      <img src="C:\Users\Administrator\dream\ppp\奶茶没有，哥的深情要不要啊.png" alt="扫码优惠" />
+    </footer>
+  </body>
+</html>
